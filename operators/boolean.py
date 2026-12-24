@@ -34,7 +34,7 @@ print(bool(myobj))
 def myFunction():
   return True
 print(myFunction())
-
+  
 def myFunction():
   return False
 if myFunction():
